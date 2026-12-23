@@ -1,0 +1,68 @@
+sarathi 
+{
+  "city": "San Francisco",
+  "region": "California",
+  "country": "US",
+  "loc": "37.7621,-122.3971",
+  "org": "AS13335 Cloudflare, Inc.",
+  "postal": "94107",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+}
+geeks for geeks:
+https://ipinfo.io/108.158.245.68
+{
+  "city": "San Francisco",
+  "region": "California",
+  "country": "US",
+  "loc": "37.7621,-122.3971",
+  "org": "AS13335 Cloudflare, Inc.",
+  "postal": "94107",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+}
+
+MDN:
+{
+  "ip": "151.101.209.91",
+  "city": "Mumbai",
+  "region": "Maharashtra",
+  "country": "IN",
+  "loc": "19.0728,72.8826",
+  "org": "AS54113 Fastly, Inc.",
+  "postal": "400017",
+  "timezone": "Asia/Kolkata",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+}
+Youtube
+https://ipinfo.io/142.251.155.4
+{
+  "ip": "142.251.155.4",
+  "city": "Mountain View",
+  "region": "California",
+  "country": "US",
+  "loc": "38.0088,-122.1175",
+  "org": "AS15169 Google LLC",
+  "postal": "94043",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+
+
+
+daraz
+{
+  "ip": "47.246.174.23",
+  "city": "Singapore",
+  "region": "Singapore",
+  "country": "SG",
+  "loc": "1.2897,103.8501",
+  "org": "AS45102 Alibaba (US) Technology Co., Ltd.",
+  "postal": "018989",
+  "timezone": "Asia/Singapore",
+  "readme": "https://ipinfo.io/missingauth"
+}
+

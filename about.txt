@@ -1,0 +1,4 @@
+echo "lenovo@DESKTOP-8O49DJ6:/mnt/d/backend/Week 1/Internet_diary$ whoami
+lenovo
+lenovo@DESKTOP-8O49DJ6:/mnt/d/backend/Week 1/Internet_diary$ date
+Sun Dec 20 08:25:25 UTC 2026"

@@ -1,0 +1,181 @@
+sarathi  
+IP Address: 172.67.161.181
+	    104.21.15.51
+Status Code: HTTP/2 200
+Header: HTTP/2 200
+date: Tue, 22 Dec 2026 02:16:26 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+x-dns-prefetch-control: on
+x-xss-protection: 0
+cross-origin-opener-policy: same-origin-allow-popups
+cross-origin-resource-policy: same-site
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://connect.facebook.net https://www.googletagmanager.com https://www.google-analytics.com https://*.clarity.ms https://static.cloudflareinsights.com https://app.saarathiacademy.com.np; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://saarathiacademy.com.np https://*.r2.cloudflarestorage.com https://lh3.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.facebook.com https://*.fbcdn.net https://www.gstatic.com https://i.ytimg.com https://img.youtube.com https://*.clarity.ms https://c.bing.com; media-src 'self' blob: https://saarathiacademy.com.np https://*.r2.cloudflarestorage.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.r2.cloudflarestorage.com https://*.supabase.co https://www.facebook.com https://*.clarity.ms wss:; frame-src 'self' blob: https://drive.google.com https://docs.google.com https://meet.google.com https://accounts.google.com https://www.google.com https://www.googletagmanager.com https://www.facebook.com https://web.facebook.com https://www.instagram.com https://www.youtube-nocookie.com https://www.youtube.com https://app.saarathiacademy.com.np; object-src 'none'; base-uri 'self'; form-action 'self' https://saarathiacademy.com.np https://www.saarathiacademy.com.np https://accounts.google.com https://www.facebook.com; frame-ancestors 'self'; upgrade-insecure-requests
+cache-control: public, max-age=0, must-revalidate, stale-while-revalidate=86400
+vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding
+x-nextjs-cache: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LNMfoC6GYjCnytY3WxSC7hiJpLIwwQTVMwJuzsPWk%2FOgJ9IDgYhlKnklK1yv583k2o8iemcHw2VOyQNkt0kbv2uMqvBQmA4zbuT4PKMugCBGRAsTuXJ9dB4MQDb4NQGiqOJVW%2FxuqnWG"}]}
+strict-transport-security: max-age=31536000; includeSubDomains
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: geolocation=(self), microphone=(self), camera=(self)
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+cf-ray: a6db9fdbdffc988a-KTM
+alt-svc: h3=":443"; ma=86400
+It mean that server responds to http.
+
+Geeks for Geeks
+IP Address: 108.158.245.3
+108.158.245.68
+108.158.245.92
+108.158.245.125
+
+Status Code: 
+HTTP/2 200
+Header: 
+HTTP/2 200
+content-type: text/html; charset=utf-8
+content-length: 120810
+server: nginx
+date: Tue, 22 Dec 2026 01:21:53 GMT
+strict-transport-security: max-age=31536000; includeSubDomains
+cache-control: s-maxage=62084, max-age=0
+x-powered-by: Next.js
+etag: "qqdksf40gd2l7u"
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self' http: https: ws: wss: data: blob: 'unsafe-eval' 'unsafe-inline'; frame-ancestors 'self';
+permissions-policy: interest-cohort=()
+vary: Accept-Encoding,Accept-Encoding
+via: 1.1 927fce288074c4c44e447c7ebb2913fa.cloudfront.net (CloudFront)
+age: 3602
+set-cookie: gfg_nluid=3f2e615983315d58d3e81a27e46657d2; Path=/; Domain=.geeksforgeeks.org; Max-Age=31536000; SameSite=Lax
+x-cache: Hit from cloudfront
+x-amz-cf-pop: DEL51-P7
+x-amz-cf-id: g-Kq8VZ-LAjdNxe-VUNR9VyjFFKb1a6WkIoLnzFZN1Gf5BVbnKgmgg==
+
+
+MDN 
+IP Address: 
+mozilla.map.fastly.net.
+151.101.209.91
+Status Code: 
+HTTP/2 200 
+Header: 
+HTTP/2 200
+x-cloud-trace-context: d0c4531c57a0e6e872ae1a44d3ed4da1
+content-type: text/html
+x-goog-metageneration: 1
+x-guploader-uploadid: AEM5jnEQ3jhegLXRgPBNWFvu3MghBDfGaz_wYOuW9-QP3k2O4D86zThyosvsyBIm4Izu-r76qZQvC8s
+via: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish
+x-frame-options: DENY
+content-security-policy: default-src 'self'; script-src 'report-sample' 'self' 'wasm-unsafe-eval' assets.codepen.io production-assets.codepen.io https://js.stripe.com transcend-cdn.com 'sha256-XNBp89FG76amD8BqrJzyflxOF9PaWPqPqvJfKZPCv7M=' 'sha256-YCNoU9DNiinACbd8n6UPyB/8vj0kXvhkOni9/06SuYw=' 'sha256-PZjP7OR6mBEtnvXIZfCZ5PuOlxoDF1LDZL8aj8c42rw='; script-src-elem 'report-sample' 'self' 'wasm-unsafe-eval' assets.codepen.io production-assets.codepen.io https://js.stripe.com transcend-cdn.com 'sha256-XNBp89FG76amD8BqrJzyflxOF9PaWPqPqvJfKZPCv7M=' 'sha256-YCNoU9DNiinACbd8n6UPyB/8vj0kXvhkOni9/06SuYw=' 'sha256-PZjP7OR6mBEtnvXIZfCZ5PuOlxoDF1LDZL8aj8c42rw='; style-src 'report-sample' 'self' 'unsafe-inline' transcend-cdn.com; object-src 'none'; base-uri 'self'; connect-src 'self' developer.allizom.org bcd.developer.allizom.org bcd.developer.mozilla.org updates.developer.allizom.org updates.developer.mozilla.org https://incoming.telemetry.mozilla.org https://observatory-api.mdn.allizom.net https://observatory-api.mdn.mozilla.net telemetry.transcend.io telemetry.us.transcend.io transcend-cdn.com https://api.github.com/search/issues https://api.stripe.com; font-src 'self'; frame-src 'self' mdn.github.io *.mdnplay.dev *.mdnyalp.dev *.play.test.mdn.allizom.net https://v2.scrimba.com https://scrimba.com jsfiddle.net www.youtube-nocookie.com codepen.io survey.alchemer.com https://js.stripe.com; img-src 'self' data: *.githubusercontent.com *.gravatar.com mozillausercontent.com firefoxusercontent.com profile.stage.mozaws.net profile.accounts.firefox.com developer.mozilla.org mdn.dev wikipedia.org upload.wikimedia.org https://mdn.github.io/shared-assets/ https://mdn.dev/; manifest-src 'self'; media-src 'self' archive.org videos.cdn.mozilla.net https://mdn.github.io/shared-assets/; child-src 'self'; worker-src 'self';
+x-goog-stored-content-encoding: identity
+x-goog-storage-class: STANDARD
+cache-control: public, max-age=3600
+strict-transport-security: max-age=63072000
+last-modified: Tue, 22 Dec 2026 00:39:18 GMT
+etag: "3be928521f2cee05b9640ce970dedd3e"
+x-goog-stored-content-length: 120453
+referrer-policy: strict-origin-when-cross-origin
+expires: Tue, 22 Dec 2026 01:55:48 GMT
+x-content-type-options: nosniff
+server: Google Frontend
+x-goog-meta-goog-reserved-file-mtime: 1797899182
+x-goog-hash: crc32c=nldVug==, md5=O+koUh8s7gW5ZAzpcN7dPg==
+x-goog-generation: 1797899958396440
+accept-ranges: bytes
+age: 1642
+date: Tue, 22 Dec 2026 02:23:16 GMT
+x-served-by: cache-sin-wsss1830041-SIN, cache-sin-wsss1830041-SIN, cache-sin-wsss1830041-SIN, cache-bom-vanm7210080-BOM
+x-cache: MISS, HIT, HIT
+x-cache-hits: 0, 51, 0
+x-timer: S1797906196.096272,VS0,VE1
+vary: Accept-Encoding
+alt-svc: h3=":443";ma=86400,h3-29=":443";ma=86400,h3-27=":443";ma=86400
+content-length: 120453
+
+Youtube
+IP Address: 
+142.251.155.4
+142.251.154.4
+142.251.151.4
+142.251.157.4
+142.251.150.4
+142.251.156.4
+142.251.153.4
+142.251.152.4
+
+Status Code:
+HTTP/2 200
+
+Header: 
+HTTP/2 200
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: Mon, 01 Jan 1990 00:00:00 GMT
+date: Tue, 22 Dec 2026 02:26:47 GMT
+content-length: 0
+p3p: CP="This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=ne for more info."
+strict-transport-security: max-age=31536000
+x-frame-options: SAMEORIGIN
+cross-origin-opener-policy: same-origin-allow-popups; report-to="youtube_main"
+origin-trial: AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9
+origin-trial: AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+origin-trial: Ao9lPbOYlYWEB+SVHe5mV2bIoTe0cN+xJ2b6VhNakYPBFQ5MGU1Eg+nxeSLMbqnFlr2xj72d2bsU3ei2gfOpKg8AAABreyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJDb25uZWN0aW9uQWxsb3dsaXN0IiwiZXhwaXJ5IjoxNzg4ODI1NjAwLCJpc1N1YmRvbWFpbiI6dHJ1ZX0=
+permissions-policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+content-security-policy: base-uri 'self';object-src 'none';script-src 'nonce-nLP5B6GyJz_p-Bn6Qt0nHA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict
+content-security-policy: require-trusted-types-for 'script'
+report-to: {"group":"youtube_main","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube_main"}]}
+accept-ch: Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+vary: Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+reporting-endpoints: crash-reporting="/web-reports?context=eJwNzXtM1WUcx3GO781xEeVwO-d3zu_3PA83bTEQjoZrukBtZG6WaSYb5IWLoBEgAYa2crAGDGpSOlPAyBAQp8VQiyGSCmpCNekfulDN0RACKW-oafT88frn8_1-vl_fGu_IVXm2tAWFtprkItv95iLbhCqxpYaX2I4EpMwqnfIlNdqPsy1-DI_60X3In603_Fl7ZS612q0nc_Ermcfhqnk4rs2jOzKAwboAfL4I4NfpALY8Y-dDrX6DneHNdtZk23GfsmOO2ZlZHciywUD-3BtE8lAQM1NB7L8dxMSVYPIGgmnwCuH50BBiC0MYyA2ltSyUu7MclPg78NQ62DLuYPC2gw8eOFjrdLJOONlyxMnyi06uPXAS9q-TpwIN7q43-OygQXOdwV_HDBJaDSpOGHifNqjsMgju0_PrBm9OGHS4XRDlIqnGxcaTLp4ecVE96SKxwI2j3U1pl5t3tMR7bpwLTbJ2mCwqNVlSbtJYZZJSY9JxyGTl5ya7j5kMnDfZdsnkwqSJMW2Sr4U_NnHNmDS5LI6mWuzeZNFXbnGh0uK5gxajhy021Fv4d1lsP28R32OR9IOFum7xSKu5YbFrzGLnpMUmH0GOEITECBLiBOazgpGXBJfTBIsyBMmZgh_zBeM7BfVvCY4XCSqKBVElguD3BJ80CGZ9KljcpPvNgqE2QW27oK1DEHZa75wVfNcpyO0VXO0XyAFBtPaalqcVaHuHBHHDgsfjAjEl8PpHkPGfzn0kYw7J2y5JsinpDZe8GyHpni9Zv1ByRvtKC0qUjGhbkyS_r5T0vyj5eZ3kwKuS6jTJ1WxJxw5J-h5JxD49P6w79ZLRRskbLZK84zpvl_x2RjKlFXfq3nnJeI8k-xtJo_bosuT-VYn3kOSo1vu35K7WdUfS-VByU8t9JDFmJGu0O5rLS9Gn3fJV-PgrUpViebji-wiF73zFHM3uUXQuVTxMVJQlKa6sUHz8guLcasWpVxQXUxQb0xTRrytitHhtkZaTqbBl6Uxz5yhGSxWJZYp72kC5YsX7ihMV-s8-xcsHFJV1itomRVWLYlmrIqpNEXZSsadd3_9aka5FdCoyzykOdSvqtciLirpLilX9ij9uKjzjil8mFR9NKxq1xU8U-SKMpQvCsM33mv1trNfswDneoz0tP80O-LJ6f4MtPKY0v7ioOD0rdldWesy2wvy8opisvMyYjMLtRdsztuZu9sR5EuI9nrjYuCWbC-L-B_wpQlk"
+document-policy: include-js-call-stacks-in-crash-reports
+server: ESF
+x-xss-protection: 0
+set-cookie: __Secure-YNID=CtoBCAUSjAEBrdpOCRQBjvtCDHkxpNtlH7EUqYurZIpOaVbHMfhlLZMm1RCa7UkGg0dnVHizPzZK8TCrTjIE8MTlqY4iFCDtrJCY9MyzZaVrbTadJ9YwA_Dsf_943J_B-n0AxKbS_otmO3lBhnv_-b51L9oFYRYo1ELPB7MXSZe5mTXG8qtnIgXPw4H-6xaW6qQ0VygFMkUBzx8w6nuL73CDxJf-BwbrXg8EXL8wungDoDSMDikJ4lUwRPcBniUV96HHPAGlO7IFPfKElgDSXRRNHm523UQdcHgoXQo; expires=Sun, 20-Jun-2027 02:26:46 GMT; path=/; domain=.youtube.com; Secure; HttpOnly; SameSite=none
+set-cookie: GPS=1; Domain=.youtube.com; Expires=Tue, 22-Dec-2026 02:56:47 GMT; Path=/; Secure; HttpOnly
+set-cookie: YSC=oMI7-C56rIs; Domain=.youtube.com; Path=/; Secure; HttpOnly; SameSite=none
+set-cookie: __Secure-YEC=; Domain=.youtube.com; Expires=Wed, 27-Mar-2024 02:26:47 GMT; Path=/; Secure; HttpOnly; SameSite=lax
+set-cookie: VISITOR_INFO1_LIVE=iVIaWL6Phv0; Domain=.youtube.com; Expires=Sun, 20-Jun-2027 02:26:47 GMT; Path=/; Secure; HttpOnly; SameSite=none
+set-cookie: VISITOR_PRIVACY_METADATA=CgJOUBIEGgAgQw%3D%3D; Domain=.youtube.com; Expires=Sun, 20-Jun-2027 02:26:47 GMT; Path=/; Secure; HttpOnly; SameSite=none
+set-cookie: __Secure-ROLLOUT_TOKEN=CMWF7ry_tuDCugEQ5fjopfvlmAMY5fjopfvlmAM%3D; Domain=youtube.com; Expires=Sun, 20-Jun-2027 02:26:47 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+
+daraz.com.np
+IP address:
+47.246.174.23
+47.246.167.152
+47.246.174.148
+47.246.167.168
+Status Code:
+HTTP/2 200
+Header: 
+HTTP/2 200
+date: Tue, 22 Dec 2026 06:14:05 GMT
+content-type: text/html; charset=utf-8
+vary: Accept-Encoding
+vary: Accept-Encoding
+vary: Accept-Encoding
+x-server-id: 28c3d6b2523ca52c32ad72931842b19a83931191d265333922692d6d6e0c4b97fb18bb2c51009db8166e40d4a73a13ee
+cache-control: max-age=60, s-maxage=120
+beacon-proxy: off
+vary: Ali-Detector-Type, Ali-Hng, X-Host, Accept-Encoding, Origin
+etag: W/"33c5a-Oh9Wssz+0tUd70hbYVFbVtVu9To"
+x-readtime: 90
+via: wormhole-cache033002236018.lazada-sg.sg52[96,304-0,H], wormhole-cache033065021025.lazada-sg.sg52[99,200-0,H]
+age: 0
+x-cache: HIT TCP_REFRESH_HIT dirn:0:58525694 mlen:-1
+vary: User-Agent
+cache-control: private, no-cache, no-store
+server: Tengine/Aserver
+eagleeye-traceid: 213bd74d17979200453893384e876b
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+

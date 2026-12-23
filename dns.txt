@@ -1,0 +1,20 @@
+daraz.com.np
+47.246.174.148
+47.246.174.23
+47.246.167.152
+47.246.167.168
+saarathiacademy.com.np
+172.67.161.181
+104.21.15.51
+geeksforgeeks.org
+108.158.245.125
+108.158.245.68
+108.158.245.3
+108.158.245.92
+developer.mozilla.org/en-US/
+;; communications error to 10.255.255.254#53: timed out
+;; communications error to 10.255.255.254#53: timed out
+;; communications error to 10.255.255.254#53: timed out
+;; no servers could be reached
+bruno-simon.com
+213.130.144.187
