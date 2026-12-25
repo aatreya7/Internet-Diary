@@ -179,3 +179,11 @@ eagleeye-traceid: 213bd74d17979200453893384e876b
 strict-transport-security: max-age=31536000
 timing-allow-origin: *
 
+1. Which site gave you more than one IP address? Why do you think that is?
+All five sites gave me more than one IP address (for example, YouTube had 8 IPs, GeeksforGeeks had 4, Daraz had 4, Sarathi had 2, and MDN had a CNAME plus an IP). I think that is because big websites use CDNs, load balancing, and multiple servers so they can handle many users at once and reply from a server closer to me.
+
+2. Which site didn't answer 200? What was the server trying to tell you?
+None of my 5 sites gave a non-200 status code in this output; all of them answered HTTP/2 200 (OK), meaning the server accepted the request and returned the page. (In my earlier notes I wrote about HTTP/2, not a redirect or error code.)
+
+3. What was the hardest thing in Week 1, and when did it finally make sense?
+Git branches, pull requests, and merge conflicts were the hardest part for me. It finally made sense when I saw both branches editing the same line and fixed the conflict markers in VS Code before committing.
